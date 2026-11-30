@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101b2d">
+  <meta name="description" content="MS Digital Services builds premium business websites, AI chatbots and digital growth solutions for businesses in India and worldwide.">
+  <meta name="keywords" content="website development, AI chatbot development, WhatsApp automation, SEO, digital agency, MS Digital Services">
+  <meta property="og:title" content="MS Digital Services | Digital Experiences That Grow Businesses">
+  <meta property="og:description" content="Premium websites, AI chatbots and digital growth solutions for businesses worldwide.">
+  <meta property="og:type" content="website">
+  <title>MS Digital Services | Websites, AI Chatbots & Digital Growth</title>
+  <style>
+    :root {
+      --navy:#101b2d; --navy2:#17263b; --ink:#172033; --ivory:#f4efe5;
+      --gold:#c6a56b; --gold2:#e0c58e; --green:#315b50; --muted:#aab4c2;
+      --white:#fff; --line:rgba(255,255,255,.13); --shadow:0 24px 70px rgba(5,12,24,.24);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--navy);color:#f8f7f3;line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    button,input,select,textarea{font:inherit}
+    .container{width:min(1160px,calc(100% - 40px));margin:auto}
+    .topbar{position:sticky;top:0;z-index:20;background:rgba(16,27,45,.91);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:.08em;font-size:15px}
+    .brand-mark{width:39px;height:39px;border:1px solid var(--gold);border-radius:12px;display:grid;place-items:center;color:var(--gold);font-family:Georgia,serif;font-size:20px}
+    .brand small{display:block;color:var(--muted);font-size:9px;letter-spacing:.22em;font-weight:600}
+    .navlinks{display:flex;align-items:center;gap:25px;color:#d8deea;font-size:13px}
+    .navlinks a:hover{color:var(--gold2)}
+    .nav-actions{display:flex;align-items:center;gap:10px}
+    .currency{background:#1b2a40;color:#fff;border:1px solid #536174;border-radius:10px;padding:9px 10px;font-size:12px}
+    .menu-btn{display:none;background:none;color:#fff;border:1px solid var(--line);border-radius:9px;padding:8px 11px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 19px;border-radius:9px;font-weight:700;font-size:13px;transition:.2s;border:1px solid transparent;cursor:pointer}
+    .btn-gold{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#172033;box-shadow:0 8px 24px rgba(198,165,107,.18)}
+    .btn-gold:hover{transform:translateY(-2px);box-shadow:0 13px 30px rgba(198,165,107,.28)}
+    .btn-outline{border-color:rgba(224,197,142,.55);color:var(--gold2);background:transparent}
+    .btn-outline:hover{background:rgba(198,165,107,.1)}
+    .hero{position:relative;overflow:hidden;padding:100px 0 92px;background:radial-gradient(ellipse at 78% 24%,rgba(49,91,80,.34),transparent 34%),radial-gradient(ellipse at 10% 80%,rgba(198,165,107,.10),transparent 35%),linear-gradient(135deg,#101b2d,#14243a 65%,#101b2d)}
+    .hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);background-size:58px 58px;mask-image:linear-gradient(to bottom,black,transparent)}
+    .hero-grid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center}
+    .eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--gold2);text-transform:uppercase;letter-spacing:.19em;font-size:10px;font-weight:800}
+    .eyebrow:before{content:"";width:28px;height:1px;background:var(--gold)}
+    h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(42px,6vw,70px);line-height:1.06;letter-spacing:-.035em;font-weight:500;margin:22px 0}
+    h1 span{color:var(--gold2);font-style:italic}
+    .hero-copy{max-width:580px;color:#c3ccd8;font-size:16px;line-height:1.8}
+    .hero-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+    .trustline{margin-top:28px;color:#aeb9c8;font-size:11px;letter-spacing:.04em}
+    .hero-art{min-height:380px;position:relative;display:grid;place-items:center}
+    .orbit{width:min(350px,85vw);aspect-ratio:1;border:1px solid rgba(198,165,107,.4);border-radius:50%;display:grid;place-items:center;position:relative;box-shadow:0 0 80px rgba(198,165,107,.07),inset 0 0 60px rgba(49,91,80,.14)}
+    .orbit:before,.orbit:after{content:"";position:absolute;border:1px solid rgba(198,165,107,.2);border-radius:50%}
+    .orbit:before{inset:28px}.orbit:after{inset:58px}
+    .core{width:155px;height:155px;border-radius:34px;transform:rotate(45deg);background:linear-gradient(145deg,#243c50,#142238);border:1px solid var(--gold);display:grid;place-items:center;box-shadow:var(--shadow)}
+    .core span{transform:rotate(-45deg);font-family:Georgia,serif;color:var(--gold2);font-size:48px}
+    .float-card{position:absolute;background:rgba(25,42,62,.94);border:1px solid rgba(224,197,142,.32);border-radius:13px;padding:13px 16px;box-shadow:var(--shadow);font-size:11px;color:#e9edf3}
+    .float-card b{display:block;color:var(--gold2);font-size:13px;margin-bottom:2px}
+    .fc1{top:42px;left:-2px}.fc2{right:-8px;top:130px}.fc3{bottom:35px;left:12px}
+    section{padding:86px 0}
+    .section-light{background:var(--ivory);color:var(--ink)}
+    .section-head{max-width:680px;margin-bottom:38px}
+    .kicker{color:#9b7842;text-transform:uppercase;letter-spacing:.2em;font-size:10px;font-weight:800}
+    h2{font-family:Georgia,"Times New Roman",serif;font-weight:500;font-size:clamp(32px,4vw,47px);line-height:1.13;margin:12px 0}
+    .section-head p{color:#657083;margin:12px 0 0;max-width:620px}
+    .services-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
+    .service-card{padding:24px 20px;border:1px solid #e2dbce;border-radius:15px;background:rgba(255,255,255,.62);min-height:190px;transition:.2s}
+    .service-card:hover{transform:translateY(-5px);box-shadow:0 16px 35px rgba(31,39,54,.09);border-color:#c6a56b}
+    .service-icon{width:42px;height:42px;border-radius:12px;background:#e9e0d0;color:#80653c;display:grid;place-items:center;font-size:19px;margin-bottom:18px}
+    .service-card h3{font-size:15px;margin:0 0 8px}.service-card p{font-size:12px;color:#687487;margin:0;line-height:1.7}
+    .split{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+    .feature-panel{border:1px solid var(--line);border-radius:20px;padding:30px;background:linear-gradient(145deg,#1a2b42,#122035);box-shadow:var(--shadow)}
+    .feature-list{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:25px}
+    .feature{display:flex;gap:11px;color:#d5dce5;font-size:13px}
+    .check{color:var(--gold2);font-weight:900}
+    .industry-tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+    .tag{border:1px solid #d8cdbb;border-radius:99px;padding:9px 14px;color:#5d6674;font-size:12px;background:rgba(255,255,255,.45)}
+    .pricing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px;align-items:stretch}
+    .price-card{background:#fff;border:1px solid #e5ddcf;border-radius:17px;padding:26px;color:var(--ink);display:flex;flex-direction:column;position:relative}
+    .price-card.featured{background:#14243a;color:#fff;border-color:var(--gold);transform:translateY(-8px);box-shadow:0 20px 50px rgba(16,27,45,.18)}
+    .plan-label{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:#967440;font-weight:800}
+    .featured .plan-label{color:var(--gold2)}
+    .price{font-family:Georgia,serif;font-size:37px;margin:14px 0 3px;letter-spacing:-.04em}
+    .price-note{font-size:11px;color:#7a8492}.featured .price-note{color:#b9c4d2}
+    .price-card ul{padding:0 0 0 18px;color:#667184;font-size:12px;line-height:2.2;margin:22px 0 25px;flex:1}
+    .featured ul{color:#d1d9e3}
+    .price-card .btn{width:100%}
+    .pricing-foot{font-size:11px;color:#737d8c;margin-top:24px;line-height:1.7}
+    .portfolio-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+    .project{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#17283e}
+    .project-visual{height:165px;padding:18px;display:flex;align-items:end;background:radial-gradient(circle at 75% 15%,rgba(198,165,107,.32),transparent 32%),linear-gradient(135deg,#263c51,#101b2d)}
+    .mock-window{width:100%;height:105px;border:1px solid rgba(255,255,255,.25);border-radius:8px;background:rgba(255,255,255,.08);padding:10px}
+    .mock-line{height:6px;width:44%;background:var(--gold);border-radius:9px;margin:8px 0}
+    .mock-line.short{width:25%;background:rgba(255,255,255,.45)}
+    .mock-blocks{display:flex;gap:6px;margin-top:10px}.mock-blocks i{display:block;height:32px;flex:1;background:rgba(255,255,255,.13);border-radius:4px}
+    .project-info{padding:19px}.project-info h3{font-size:15px;margin:0 0 6px}.project-info p{color:#aeb9c8;font-size:12px;margin:0 0 10px}
+    .demo-label{font-size:9px;letter-spacing:.12em;color:var(--gold2);text-transform:uppercase}
+    .steps{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+    .step{border-top:1px solid #d3c4aa;padding:18px 10px 0 0}.step-num{color:#a17e48;font-family:Georgia,serif;font-size:26px}.step h3{font-size:13px;margin:7px 0}.step p{font-size:11px;color:#6b7482;margin:0}
+    .contact-wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:45px;align-items:start}
+    .contact-card{border:1px solid var(--line);background:#17283e;border-radius:17px;padding:27px}
+    .contact-card p{color:#b9c4d2;font-size:13px}
+    .contact-detail{padding:14px 0;border-bottom:1px solid var(--line);font-size:13px;color:#e9edf3}
+    .contact-detail span{display:block;color:var(--gold2);font-size:10px;text-transform:uppercase;letter-spacing:.14em;margin-bottom:4px}
+    form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    .field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}
+    label{font-size:11px;color:#c5ceda}
+    input,select,textarea{width:100%;border:1px solid #46566b;background:#101d30;color:#fff;border-radius:8px;padding:12px;font-size:12px;outline:none}
+    input:focus,select:focus,textarea:focus{border-color:var(--gold)}
+    textarea{min-height:105px;resize:vertical}
+    .form-note{font-size:10px;color:#9daabd;grid-column:1/-1;margin:0}
+    footer{border-top:1px solid var(--line);padding:27px 0;color:#aab5c3;font-size:11px}
+    .footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    .wa-float{position:fixed;right:20px;bottom:20px;z-index:30;background:#1e9e61;color:white;border-radius:99px;padding:13px 17px;font-size:12px;font-weight:800;box-shadow:0 10px 28px rgba(0,0,0,.3)}
+    .toast{position:fixed;left:50%;bottom:25px;transform:translateX(-50%);background:#f4efe5;color:#172033;padding:10px 16px;border-radius:9px;font-size:12px;display:none;z-index:50}
+    @media(max-width:900px){.navlinks{display:none;position:absolute;top:76px;left:0;right:0;background:#101b2d;padding:20px 25px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.menu-btn{display:block}.nav .btn{display:none}.hero-grid,.split,.contact-wrap{grid-template-columns:1fr}.hero{padding:72px 0}.hero-art{min-height:320px}.services-grid{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(3,1fr)}}
+    @media(max-width:620px){.container{width:min(100% - 30px,1160px)}.nav{height:68px}.brand{font-size:13px}.brand-mark{width:35px;height:35px}.currency{max-width:105px;padding:8px 6px}.navlinks{top:68px}.hero{padding:62px 0 50px}.hero-grid{gap:20px}.hero-art{min-height:275px}.orbit{width:260px}.core{width:118px;height:118px}.core span{font-size:37px}.float-card{font-size:9px;padding:9px 11px}.fc1{top:18px}.fc2{right:0;top:105px}.fc3{bottom:10px}section{padding:64px 0}.services-grid{grid-template-columns:1fr 1fr;gap:10px}.service-card{padding:17px 13px;min-height:175px}.service-card h3{font-size:13px}.service-card p{font-size:11px}.pricing-grid,.portfolio-grid{grid-template-columns:1fr}.price-card.featured{transform:none}.steps{grid-template-columns:1fr 1fr}.feature-list{grid-template-columns:1fr}.contact-wrap{gap:20px}form{grid-template-columns:1fr}.field.full,.form-note{grid-column:auto}.wa-float{right:12px;bottom:12px;padding:11px 14px}.footer-inner{flex-direction:column}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="MS Digital Services home">
+        <span class="brand-mark">MS</span><span>MS DIGITAL<small>DIGITAL SERVICES</small></span>
+      </a>
+      <nav class="navlinks" id="navlinks">
+        <a href="#services">Services</a><a href="#about">Why Us</a><a href="#pricing">Pricing</a><a href="#work">Portfolio</a><a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <select class="currency" id="currency" aria-label="Choose currency">
+          <option value="INR">INR ₹</option><option value="USD">USD $</option><option value="AED">AED د.إ</option><option value="GBP">GBP £</option><option value="EUR">EUR €</option><option value="CAD">CAD $</option><option value="AUD">AUD $</option>
+        </select>
+        <a class="btn btn-gold" href="#contact">Let's Talk</a>
+        <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Your digital growth partner · Worldwide</div>
+          <h1>We Build Digital Experiences That <span>Grow Businesses.</span></h1>
+          <p class="hero-copy">Premium websites, intelligent AI chatbots and practical digital solutions that help ambitious businesses attract customers, respond faster and grow with confidence.</p>
+          <div class="hero-ctas"><a class="btn btn-gold" href="#contact">Get a Free Consultation ↗</a><a class="btn btn-outline" href="#services">Explore Our Services</a></div>
+          <div class="trustline">INDIA BASED · SERVING CLIENTS WORLDWIDE · BUILT AROUND YOUR BUSINESS</div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit"><div class="core"><span>MS</span></div></div>
+          <div class="float-card fc1"><b>Web Experiences</b>Designed to convert</div>
+          <div class="float-card fc2"><b>AI Solutions</b>Smarter conversations</div>
+          <div class="float-card fc3"><b>Digital Growth</b>Built for business</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-light" id="services">
+      <div class="container">
+        <div class="section-head"><div class="kicker">What we do</div><h2>Digital services, thoughtfully delivered.</h2><p>From your first online presence to smarter customer conversations, we bring the essential digital pieces together.</p></div>
+        <div class="services-grid">
+          <article class="service-card"><div class="service-icon">⌘</div><h3>Website Development</h3><p>Modern, mobile-friendly business websites and landing pages built around your goals.</p></article>
+          <article class="service-card"><div class="service-icon">✧</div><h3>AI Chatbots</h3><p>Helpful AI assistants that answer common questions and capture customer enquiries.</p></article>
+          <article class="service-card"><div class="service-icon">◉</div><h3>WhatsApp Automation</h3><p>Streamline customer conversations with carefully planned WhatsApp workflows.</p></article>
+          <article class="service-card"><div class="service-icon">⌕</div><h3>SEO & Google</h3><p>Technical SEO foundations and Google visibility improvements for your website.</p></article>
+          <article class="service-card"><div class="service-icon">◎</div><h3>Social Media Management</h3><p>Consistent social media content and profile management for your brand.</p></article>
+          <article class="service-card"><div class="service-icon">↗</div><h3>Meta & Google Ads</h3><p>Campaign planning and management focused on measurable business objectives.</p></article>
+          <article class="service-card"><div class="service-icon">▶</div><h3>Promotional Videos</h3><p>Promotional creatives and AI-assisted videos to present your business.</p></article>
+          <article class="service-card"><div class="service-icon">✦</div><h3>Digital Strategy</h3><p>Practical guidance to connect your website, content and customer journey.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container split">
+        <div><div class="kicker">Why MS Digital Services</div><h2>Thoughtful technology. A more confident online presence.</h2><p class="hero-copy">We combine clean design with practical digital tools. Every project starts with understanding your business, your customers and what a successful outcome should look like.</p><div class="industry-tags"><span class="tag">Clinics & Healthcare</span><span class="tag">Cleaning Services</span><span class="tag">Salons & Wellness</span><span class="tag">Restaurants</span><span class="tag">Garages</span><span class="tag">Home Services</span></div></div>
+        <div class="feature-panel"><div class="eyebrow">The MS approach</div><h2 style="font-size:31px">Built around your business, not a one-size-fits-all template.</h2><div class="feature-list"><div class="feature"><span class="check">✓</span><span>Worldwide remote delivery</span></div><div class="feature"><span class="check">✓</span><span>Mobile-first experiences</span></div><div class="feature"><span class="check">✓</span><span>Clear project communication</span></div><div class="feature"><span class="check">✓</span><span>Practical AI integration</span></div><div class="feature"><span class="check">✓</span><span>Transparent project scope</span></div><div class="feature"><span class="check">✓</span><span>Post-launch assistance</span></div></div></div>
+      </div>
+    </section>
+
+    <section class="section-light" id="pricing">
+      <div class="container">
+        <div class="section-head"><div class="kicker">Transparent starting prices</div><h2>Choose the right starting point.</h2><p>These are starting prices for clearly scoped projects. Select your preferred currency above; final quotes depend on requirements, integrations and content.</p></div>
+        <div class="pricing-grid">
+          <article class="price-card"><div class="plan-label">Essential</div><h3>Business Website</h3><div class="price" data-price="website">₹14,999</div><div class="price-note">Starting price · one-time project</div><ul><li>Up to 5 pages</li><li>Responsive premium design</li><li>Contact and WhatsApp links</li><li>Basic on-page SEO setup</li><li>30-day post-launch support</li></ul><a class="btn btn-outline" style="color:#80653c;border-color:#bda477" href="#contact" data-plan="Business Website">Enquire about website</a></article>
+          <article class="price-card featured"><div class="plan-label">Most Popular · Recommended</div><h3>Website + AI Chatbot</h3><div class="price" data-price="bundle">₹29,999</div><div class="price-note">Starting price · one-time project</div><ul><li>Up to 5–7 pages</li><li>Premium responsive website</li><li>AI chatbot setup and training</li><li>Lead capture workflow</li><li>Basic SEO foundations</li><li>30-day post-launch support</li></ul><a class="btn btn-gold" href="#contact" data-plan="Website + AI Chatbot">Get this package</a></article>
+          <article class="price-card"><div class="plan-label">Advanced</div><h3>Business Growth</h3><div class="price" data-price="growth">₹49,999</div><div class=
